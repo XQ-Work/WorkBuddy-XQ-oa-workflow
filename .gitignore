@@ -1,0 +1,17 @@
+config.json
+__pycache__/
+*.pyc
+node_modules/
+.DS_Store
+Thumbs.db
+
+# 模板目录里的真实数据文件（供应商银行账号），永不入库
+templates/03_单据类/付款单数据库*
+
+# ── 本项目：业务数据与运行态一律不在仓库内（data_root 指向项目根的业务区）
+*.db
+*.db-journal
+edge_profile/
+系统/运行/
+50_记录/
+60_系统/运行/

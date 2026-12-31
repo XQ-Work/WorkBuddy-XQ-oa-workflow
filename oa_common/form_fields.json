@@ -1,0 +1,150 @@
+{
+  "_meta": {
+    "what": "OA 表单字段字典（唯一真源）",
+    "why": "原先 m02/m04/m05/m06 各自硬编码 F 字典，其中 m04/m05/m06 各存两份，改一处忘另一处。2026-11-12 收口到这里。",
+    "source": "field id 由 OA 页面探针实测获得，勿手改；改字段请先在 OA 页面上核对。",
+    "kinds": {
+      "main": "普通表单项",
+      "detail_row": "明细表行内控件，field_id 带 _<行号> 后缀（如 _0）",
+      "checkbox": "复选框组，一个选项一个 field id",
+      "fixed": "固定值，不取自数据（如印章类型=1528）"
+    }
+  },
+  "m02": {
+    "workflow": "475401",
+    "label": "事项审批",
+    "fields": [
+      { "key": "填报金额", "field_id": "field493135", "kind": "main", "widget": "input" },
+      { "key": "采购类事项类型", "field_id": "field493136", "kind": "main", "widget": "select" },
+      { "key": "概述", "field_id": "field496131", "kind": "main", "widget": "textarea" },
+      { "key": "内容", "field_id": "field496130", "kind": "main", "widget": "textarea" }
+    ],
+    "fixed": {},
+    "checkbox": {}
+  },
+  "m04": {
+    "workflow": "444401",
+    "label": "供应商建档",
+    "fields": [
+      { "key": "公司类型", "field_id": "field403694", "kind": "main", "widget": "select" },
+      { "key": "操作状态", "field_id": "field403696", "kind": "main", "widget": "select" },
+      { "key": "板块", "field_id": "field403640", "kind": "main", "widget": "select" },
+      { "key": "确定方式", "field_id": "field507131", "kind": "main", "widget": "select" },
+      { "key": "情况说明", "field_id": "field511130", "kind": "main", "widget": "textarea" },
+      { "key": "名称", "field_id": "field403642", "kind": "main", "widget": "放大镜" },
+      { "key": "所属类型", "field_id": "field403645", "kind": "main", "widget": "select" },
+      { "key": "法人", "field_id": "field403643", "kind": "main", "widget": "input" },
+      { "key": "注册资本", "field_id": "field403644", "kind": "main", "widget": "input" },
+      { "key": "经营范围", "field_id": "field403650", "kind": "main", "widget": "textarea" },
+      { "key": "是否内部公司", "field_id": "field403646", "kind": "main", "widget": "radio" },
+      { "key": "电话", "field_id": "field403664", "kind": "main", "widget": "input" },
+      { "key": "联系人", "field_id": "field403674", "kind": "main", "widget": "input" },
+      { "key": "开户行", "field_id": "field403702_0", "kind": "detail_row", "widget": "input", "note": "银行明细第 0 行" },
+      { "key": "开户行地址", "field_id": "field403705_0", "kind": "detail_row", "widget": "input", "note": "银行明细第 0 行" },
+      { "key": "账号", "field_id": "field403708_0", "kind": "detail_row", "widget": "input", "note": "银行明细第 0 行" },
+      { "key": "行号", "field_id": "field403711_0", "kind": "detail_row", "widget": "input", "note": "银行明细第 0 行" }
+    ],
+    "fixed": {},
+    "checkbox": {
+      "货物类": "field403636",
+      "服务类": "field403637",
+      "工程类": "field403638",
+      "劳务咨询顾问类": "field507130"
+    }
+  },
+  "m05": {
+    "workflow": "476402",
+    "label": "合同会签",
+    "title_prefix": "070302水务板块-非投资并购类合同会签-荆州荆清-肖桥-",
+    "fields": [
+      { "key": "所属板块", "field_id": "field41343", "kind": "main", "widget": "select" },
+      { "key": "水务板块", "field_id": "field41366", "kind": "main", "widget": "select" },
+      { "key": "项目状态W", "field_id": "field41448", "kind": "main", "widget": "select" },
+      { "key": "项目种类", "field_id": "field41447", "kind": "main", "widget": "select" },
+      { "key": "板块事项审批", "field_id": "field41367", "kind": "main", "widget": "放大镜" },
+      { "key": "投资类型", "field_id": "field41306", "kind": "main", "widget": "select" },
+      { "key": "采购类", "field_id": "field503130", "kind": "main", "widget": "select" },
+      { "key": "人员所属", "field_id": "field175130", "kind": "main", "widget": "select" },
+      { "key": "关联审批", "field_id": "field497630", "kind": "main", "widget": "放大镜" },
+      { "key": "项目状态", "field_id": "field41328", "kind": "main", "widget": "select" },
+      { "key": "项目类型", "field_id": "field41314", "kind": "main", "widget": "select" },
+      { "key": "合同内容", "field_id": "field48686", "kind": "main", "widget": "select" },
+      { "key": "合同所属类型", "field_id": "field44486", "kind": "main", "widget": "select" },
+      { "key": "合同类型", "field_id": "field41310", "kind": "main", "widget": "select" },
+      { "key": "新合同名称", "field_id": "field41336", "kind": "main", "widget": "input" },
+      { "key": "母合同", "field_id": "field41329", "kind": "main", "widget": "放大镜" },
+      { "key": "合同总金额", "field_id": "field41345", "kind": "main", "widget": "input" },
+      { "key": "甲方", "field_id": "field41324", "kind": "main", "widget": "放大镜" },
+      { "key": "乙方", "field_id": "field41325", "kind": "main", "widget": "放大镜" },
+      { "key": "债权类", "field_id": "field53306", "kind": "main", "widget": "select" },
+      { "key": "报装", "field_id": "field57106", "kind": "main", "widget": "select" },
+      { "key": "摘要", "field_id": "field41340", "kind": "main", "widget": "textarea" },
+      { "key": "印章类型", "field_id": "field41307", "kind": "main", "widget": "select" },
+      { "key": "印章分部", "field_id": "field106131", "kind": "main", "widget": "select" },
+      { "key": "合同关联分部甲", "field_id": "field378630", "kind": "main", "widget": "select" },
+      { "key": "监印人", "field_id": "field316130", "kind": "main", "widget": "input" },
+      { "key": "文档名称", "field_id": "field106130", "kind": "main", "widget": "input" },
+      { "key": "法人章", "field_id": "field106133", "kind": "main", "widget": "select" }
+    ],
+    "fixed": {
+      "field41307": "1528",
+      "field106131": "325",
+      "field378630": "325"
+    },
+    "checkbox": {}
+  },
+  "m06": {
+    "workflow": "486901",
+    "label": "付款申请",
+    "title_prefix": "(071501)水务付款申请-荆州荆清-肖桥-",
+    "fields": [
+      { "key": "是否为采购类", "field_id": "field494131", "kind": "main", "widget": "radio" },
+      { "key": "项目公司类型", "field_id": "field248130", "kind": "main", "widget": "select" },
+      { "key": "是否启迪环境相关付款", "field_id": "field460630", "kind": "main", "widget": "radio" },
+      { "key": "采购类事项类型", "field_id": "field494132", "kind": "main", "widget": "select" },
+      { "key": "填报币种", "field_id": "field42894", "kind": "main", "widget": "select" },
+      { "key": "填报金额", "field_id": "field43966", "kind": "main", "widget": "input" },
+      { "key": "付款单位名称", "field_id": "field249130", "kind": "main", "widget": "放大镜" },
+      { "key": "收款单位信息", "field_id": "field43298", "kind": "main", "widget": "放大镜" }
+    ],
+    "fixed": {},
+    "checkbox": {},
+    "details": {
+      "detail0": {
+        "label": "付款信息明细",
+        "add_button": "$addbutton0$",
+        "fields": [
+          { "key": "费用说明", "field_id": "field43271" },
+          { "key": "发票张数", "field_id": "field42925" },
+          { "key": "费用金额", "field_id": "field42926" },
+          { "key": "附件", "field_id": "field43272" }
+        ]
+      },
+      "detail4": {
+        "label": "电子发票信息",
+        "add_button": "$addbutton4$",
+        "note": "行内控件名 = 字段名 + _行序号",
+        "fields": [
+          { "key": "报销人", "field_id": "field43291", "note": "人员选择器，进表单由 OA 预填当前经办人，不主动改写" },
+          { "key": "发票内容", "field_id": "field43292" },
+          { "key": "发票号码", "field_id": "field43293" },
+          { "key": "发票号码对比", "field_id": "field43297", "note": "防错用，与号码同值" },
+          { "key": "开票日期", "field_id": "field43294", "note": "隐藏框 + 日历按钮 field43294_0browser，必须 JS 写值派发事件" },
+          { "key": "发票金额", "field_id": "field43295" }
+        ]
+      },
+      "detail2": {
+        "label": "收款单位银行信息",
+        "note": "放大镜选完收款单位后 OA 自动带出，行内控件 = 字段_0",
+        "fields": [
+          { "key": "收款单位名称", "field_id": "field469144" },
+          { "key": "开户行", "field_id": "field42927" },
+          { "key": "银行账号", "field_id": "field42909" },
+          { "key": "联行号", "field_id": "field42908" },
+          { "key": "供应商电话", "field_id": "field404130" },
+          { "key": "备注", "field_id": "field469145" }
+        ]
+      }
+    }
+  }
+}
